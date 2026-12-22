@@ -1,8 +1,12 @@
-<div align="center">
-  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a08cddb-6691-4dd5-80e8-791ce3bece48/d8sqkcj-e75aa3a0-2056-420f-95b9-c0932c567465.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBhMDhjZGRiLTY2OTEtNGRkNS04MGU4LTc5MWNlM2JlY2U0OFwvZDhzcWtjai1lNzVhYTNhMC0yMDU2LTQyMGYtOTViOS1jMDkzMmM1Njc0NjUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0fUHKJT_l9SQEnkdpbShwCEkTWeaIv4p0oit3lbfiGI" alt="Red pixel ghost" height="110" />
-  <h1>Hi there! 👋 I'm Alex</h1>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF3B3B&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Web%2C+mobile+%26+desktop+apps;Systems+integration+%26+middleware" alt="Full-Stack Developer. Web, mobile and desktop apps. Systems integration and middleware." />
-</div>
+<img align="left" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a08cddb-6691-4dd5-80e8-791ce3bece48/d8sqkcj-e75aa3a0-2056-420f-95b9-c0932c567465.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBhMDhjZGRiLTY2OTEtNGRkNS04MGU4LTc5MWNlM2JlY2U0OFwvZDhzcWtjai1lNzVhYTNhMC0yMDU2LTQyMGYtOTViOS1jMDkzMmM1Njc0NjUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0fUHKJT_l9SQEnkdpbShwCEkTWeaIv4p0oit3lbfiGI" alt="Red pixel ghost" height="110" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&duration=2000&repeat=false&color=F0F6FC&vCenter=true&width=440&height=55&lines=Hi+there!+%F0%9F%91%8B+I'm+Alex" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&duration=2000&repeat=false&color=1F2328&vCenter=true&width=440&height=55&lines=Hi+there!+%F0%9F%91%8B+I'm+Alex" alt="Hi there! 👋 I'm Alex" />
+</picture>
+<br />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF3B3B&vCenter=true&width=440&height=45&lines=Full-Stack+Developer;Web%2C+mobile+%26+desktop+apps;Systems+integration+%26+middleware" alt="Full-Stack Developer. Web, mobile and desktop apps. Systems integration and middleware." />
+<br clear="left" />
+<br />
 
 I'm a **full-stack developer** from Mexico 🇲🇽. I've been building software since 2020: web, mobile and desktop apps, plus the integrations that get a company's systems talking to each other.
 
