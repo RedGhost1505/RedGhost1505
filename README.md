@@ -1,63 +1,72 @@
-# Hi there! 👋 Welcome to my GitHub profile ⚡
-
-I'm Alex, a **22-year-old developer** with 4 years of experience in creating web applications, mobile apps, and innovative solutions. I’m currently working on **Pump-it**, a project that I’m really excited about! 💪
-
-## A little about me ⚡
-- 💻 I’ve been coding for 4 years, focusing on **web development**, **mobile apps**, and **UI/UX design**.
--  🚀 Currently working on **Pump-it**, an app designed to help users correct their exercise technique while lifting weights, offering real-time feedback to prevent injuries and improve form.
-- ⚙️ I enjoy working with tools and frameworks like **React**, **Tailwind CSS**, **Node.js**, **Next.js**, **Vue**, **Flask**, **Django** and **Firebase**.
-- 🌱 Always learning new things, currently diving deeper into **DevOps**, **microservices architecture**, and expanding my knowledge in **Artificial Intelligence**.
-- 💡 I’m passionate about building clean, user-friendly interfaces and creating products that make a difference.
-
-## What can you find here? 👀
-In my repositories, you’ll find a variety of projects I’ve worked on, including web apps, mobile apps, and tools I’ve built in my free time. Whether you’re looking for inspiration or just browsing, I hope you find something interesting!
-
-## Let’s connect 🌐
-- LinkedIn: https://www.linkedin.com/in/alejandro-ram%C3%ADrez-a5b793192/
-
----
-
-Thanks for checking out my profile! Feel free to explore my work, and don’t hesitate to reach out if you want to collaborate or just chat about tech. 😊
-<br/>
-<br/>
-<h2 align="center">📈 Some stats 📈</h2>
-<br/>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RedGhost1505&show_icons=true&theme=synthwave" alt="Anurag's GitHub stats" height="195" style="margin-right: 2px;" />
-  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a08cddb-6691-4dd5-80e8-791ce3bece48/d8sqkcj-e75aa3a0-2056-420f-95b9-c0932c567465.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBhMDhjZGRiLTY2OTEtNGRkNS04MGU4LTc5MWNlM2JlY2U0OFwvZDhzcWtjai1lNzVhYTNhMC0yMDU2LTQyMGYtOTViOS1jMDkzMmM1Njc0NjUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0fUHKJT_l9SQEnkdpbShwCEkTWeaIv4p0oit3lbfiGI" alt="Anurag's GitHub stats" height="195"/>
-</div>
-<br/>
-<h2 align="center">👾 My contributions 👾</h2>
-<div align="center">
-  <img src="https://github.com/RedGhost1505/RedGhost1505/blob/output/github-snake-dark.svg" alt="snake gif"/>
-</div>
-<br/>
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,mui,html,css,vscode,github,figma,tailwind,git,r" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,express,firebase,mongodb,c,java,nextjs,mysql,flask" /><br>
-</div>
-<br/>
-<br/>
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedGhost1505&layout=compact&theme=synthwave" alt="Anurag's GitHub stats" height="195"/>
-</div>
-<br/>
-<h2 align="center">🏆Let's go !!🏆</h2>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RedGhost1505&theme=dracula&no-frame=true&no-bg=false&margin-w=4" />
-</div>
-<br/>
-<div align="center">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=RedGhost1505&radius=16&theme=react&area=true&order=5"/>
-</div>
-<br/>
-<div align="center">
-    <img src="https://visitcount.itsvg.in/api?id=RedGhost1505&icon=0&color=6" alt="Buy Me A Coffee" 
-    style="height: 26px !important; margin-top: 10px !important; margin-bottom: 30px !important;"
-      />
+  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a08cddb-6691-4dd5-80e8-791ce3bece48/d8sqkcj-e75aa3a0-2056-420f-95b9-c0932c567465.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBhMDhjZGRiLTY2OTEtNGRkNS04MGU4LTc5MWNlM2JlY2U0OFwvZDhzcWtjai1lNzVhYTNhMC0yMDU2LTQyMGYtOTViOS1jMDkzMmM1Njc0NjUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0fUHKJT_l9SQEnkdpbShwCEkTWeaIv4p0oit3lbfiGI" alt="Red pixel ghost" height="110" />
+  <h1>Hi there! 👋 I'm Alex</h1>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF3B3B&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Web%2C+mobile+%26+desktop+apps;Systems+integration+%26+middleware" alt="Full-Stack Developer. Web, mobile and desktop apps. Systems integration and middleware." />
 </div>
 
+I'm a **full-stack developer** from Mexico 🇲🇽. I've been building software since 2020: web, mobile and desktop apps, plus the integrations that get a company's systems talking to each other.
 
+- 🎨 Started out in UI/UX, so I care about how things look and feel as much as how they work
+- 💬 Spanish (native), English (advanced)
+
+## 💼 Experience
+
+### Konfront · Full-Stack Developer
+*Jun 2025 – Dec 2026*
+- Designed and implemented the architecture that unified **City Storage**'s platforms, with Bubble.io middleware connecting billing (Toku), CRM (HubSpot), ERP (SiteLink) and invoicing (Facturama). No more manual data entry.
+- Redesigned the core platform of **Biossmann** (medical sector), making orders faster to process and easier to track.
+- Led its AI-assisted migration from a FlutterFlow prototype to a cross-platform **React Native + Electron** app with a **Flask** API on **AWS**.
+
+### Levisoft.io · Tech Lead & Web Developer
+*Mar 2024 – Feb 2025*
+- Led a team as both Tech Lead and Project Manager, owning scope, resources and delivery.
+- Led front-end development of an admin dashboard for **Gemma** gas stations (MERN + Vite).
+- Managed an IoT project that brought **RFID** readings into **Wash Cycle Laundry**'s ERP in real time.
+- Led a workflow automation app for **IDEABITAT** with React, Power BI and Dynamics 365 Business Central.
+
+### Abat North America · Junior Web Developer
+*May 2023 – Feb 2024*
+- Built front-end components in **Vue.js, UI5 and .NET** for logistics planning systems at **Mercedes-Benz** truck plants.
+
+### Freelance · Web Developer & UI/UX Designer
+*Aug 2020 – May 2023*
+- Designed interfaces and full user flows in Figma, and collaborated on a logistics ERP and a mobile app that gives doctors quick access to patient records.
+
+## 🚀 Projects & hackathons
+
+- 🏋️ **Pump-it**: computer vision app that analyzes your exercise posture in real time with Google MediaPipe to help prevent injuries. Presented at an engineering congress. [Web app](https://github.com/RedGhost1505/pump-it-2.0) · [Python prototype](https://github.com/RedGhost1505/Pump-it-Heart)
+- 🪐 **NASA Space Apps Challenge**: interactive 3D web planetarium built with React, Three.js and GSAP.
+- 🩻 **Talent Land Hackathon (Salud Digna)**: medical imaging viewer and integrated ecosystem for doctors.
+
+## ⚒️ Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,cs,cpp" alt="Python, JavaScript, TypeScript, Java, C#, C++" />
+
+**Front-end, mobile & desktop**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,tailwind,electron,threejs" alt="React and React Native, Next.js, Vite, Vue.js, Tailwind CSS, Electron, Three.js" />
+
+**Back-end, data & cloud**
+
+<img src="https://skillicons.dev/icons?i=nodejs,flask,django,dotnet,mongodb,aws,azure" alt="Node.js, Flask, Django, .NET, MongoDB, AWS, Azure" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,figma" alt="Git, GitHub, GitLab, Figma" />
+
+Also: React Native · UI5 · shadcn/ui · Chakra UI · FlutterFlow · Bubble.io · HubSpot
+
+## 👾 My contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RedGhost1505/RedGhost1505/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/RedGhost1505/RedGhost1505/output/github-snake.svg" alt="Snake eating my GitHub contributions" />
+  </picture>
+</div>
+
+## 🌐 Let's connect
+
+Want to collaborate or just chat about tech? Find me on [LinkedIn](https://www.linkedin.com/in/josua-alejandro).
